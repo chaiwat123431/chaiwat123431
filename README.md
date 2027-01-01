@@ -41,8 +41,10 @@ I speak French, English and Thai. When I'm not programming, you can find me at t
 
 #### Try my projects
 
-- **[RAG Knowledge Assistant](https://rag-knowledge-assistant-navy.vercel.app)**: ask questions about your documents and get answers with cited sources
+- **[Sterile Processing Tracker](https://steril.89.167.113.165.sslip.io)**: follow surgical instrument sets and see what happens when a sterilizer load fails (demo login on the page)
 - **[Washer-disinfector controller](https://wokwi.com/projects/484881907009888257)**: run a machine cycle on a simulated ESP32 and trigger faults yourself
+- **[RAG Knowledge Assistant](https://rag-knowledge-assistant-navy.vercel.app)**: ask questions about your documents and get answers with cited sources
+- **[Monitoring and failure prediction](https://89.167.113.165.sslip.io)**: explore anomalies detected in replayed server metrics
 - **[Dames Junior](https://dames-junior.vercel.app)**: play checkers against the computer (built by a team of two)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/chaiwat-aikaew)
